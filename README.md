@@ -62,4 +62,4 @@ Serial port, camera sources and the path to the calibration files are set in `sy
 
 ## Team
 
-Andrii Bessarab, Jason, Adam Turaj
+Andrii Bessarab, Jason Liang, Adam Turaj
