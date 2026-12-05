@@ -1,5 +1,9 @@
 # GrabGaze
 
+<p>
+  <img src="assets/grabgaze.jpg" alt="Dobot Magician arm next to the camera glasses and an AprilTag-marked wrench" height="300" />
+</p>
+
 A Dobot Magician arm that hands a worker the part they're looking at. The worker wears 3D-printed glasses with a camera; when they hold their gaze on a tagged part, an overhead camera locates that part and the worker's hand, and the arm picks the part up and places it in their hand.
 
 Built in 24 hours at the Toyota Innovation Challenge (May 2026). Won **Best Hackathon Presentation** out of 50 teams. In the live demo the arm delivered 3 tools in sequence.
